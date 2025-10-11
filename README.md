@@ -97,7 +97,7 @@ Some data was highly skewed so some experimental graphs didn’t produce any vis
 
 This can very easily be extended to more cities/states and more accurate and inclusive insights can be gather from the data which in-turn might help to come up with effective solutions.
 
-From this exploratory analysis, we could employ modelling techniques to see which areas are more prone to collisions, and make those areas safer (eg adding more speed bumps, adding stop signs and more traffic lights).
+From this exploratory analysis, I could employ modelling techniques to see which areas are more prone to collisions, and make those areas safer (eg adding more speed bumps, adding stop signs and more traffic lights).
 
 ## 3.4 Lessons Learned:
 
