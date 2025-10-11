@@ -105,6 +105,3 @@ Learned to work with big dataset (5 million observations) with skewness and a lo
 
 The collected data was very dirty, and had to be cleaned in many ways. So, learned to do that.
 
-# Reference
-
-https://data.cityofnewyork.us/
