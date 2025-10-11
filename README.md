@@ -19,7 +19,7 @@ It should be noted that the data is preliminary and subject to change when the M
 
 The data is available in multiple formats but i have used the .csv file.
 The data contains entries from 2012 to as latest as September 22, 2025 and it is updated every week
-There are 29 features and 2,044,903 entries of crashes.
+There are 29 features and 2,208,171 entries of crashes.
 
 The data includes information about the following:
 
